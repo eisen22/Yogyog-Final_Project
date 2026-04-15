@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Yogyog-Final_Project/static/css/main.3a0b9114.css",
+    "main.js": "/Yogyog-Final_Project/static/js/main.96a2a588.js",
+    "index.html": "/Yogyog-Final_Project/index.html",
+    "main.3a0b9114.css.map": "/Yogyog-Final_Project/static/css/main.3a0b9114.css.map",
+    "main.96a2a588.js.map": "/Yogyog-Final_Project/static/js/main.96a2a588.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3a0b9114.css",
+    "static/js/main.96a2a588.js"
+  ]
+}
